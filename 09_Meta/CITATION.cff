@@ -1,6 +1,6 @@
 cff-version: 1.2.0
-message: "Jika memakai paket ini, mohon sitasi."
-title: "Paket GRC - Kebocoran Data Registrasi Kartu SIM Nasional 2022"
+message: "If you use this GRC portfolio package, please cite it as below."
+title: "GRC Package - 2022 Indonesian National SIM Card Registration Data Breach"
 authors:
   - last-names: Saleh
     given-names: Zaky Naufal

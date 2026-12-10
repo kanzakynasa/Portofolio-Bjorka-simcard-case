@@ -1,21 +1,21 @@
-# Catatan Verifikasi (status v1.1)
+# Verification Notes (Status: v1.1)
 
-## Sudah diperbaiki di paket
-1. Ukuran data diseragamkan: 87 GB tidak terkompresi / ~18 GB terkompresi; "~130 GB" dihapus (tidak ditemukan sumbernya).
-2. Tenggat 14 hari: dikoreksi ke Permenkominfo 20/2016 Ps 28c; kewajiban notifikasi = PP 71/2019 Ps 14(5); PP 71 Ps 24(3) = pengamanan & pelaporan. Makalah menulis "Pasal 24 (1-2), 14 hari" (keliru).
-3. UU ITE: Pasal 30 & 32 tetap ada di UU 1/2024; gunakan versi saat tempus delicti (2022).
-4. UU PDP ditandai komparatif/non-retroaktif; 3x24 jam.
-5. Klaim "terbukti kuat / sempurna" -> "dugaan / prima facie"; klaim validitas data diperhalus (15-20% sampel valid menurut Kominfo; nomor aktif menurut pakar).
-6. Ukuran berkas sampel 143,2 MB vs ~159 MB (makalah) ditandai "perlu dikonfirmasi dari arsip Anda".
-7. T0 CAPA didefinisikan; ID CAPA dipetakan ke Tabel 5.
-8. Temuan kontrol ISO diberi label "terindikasi" (desk review, bukan audit).
+## Resolved in This Package
+1. Standardized dataset size: 87 GB uncompressed / ~18 GB compressed; removed "~130 GB" (unverified in public sources).
+2. Corrected 14-day notification deadline to Permenkominfo 20/2016 Art. 28(c); written breach notification obligation = PP 71/2019 Art. 14(5); PP 71/2019 Art. 24(3) = containment & incident reporting. (The paper cited "Art. 24(1–2), 14 days", which was inaccurate.)
+3. UU ITE: Articles 30 & 32 remain in Law 1/2024; applied the version in force at *tempus delicti* (2022).
+4. Marked UU PDP No. 27/2022 as comparative/non-retroactive (3x24-hour notification).
+5. Softened legal/forensic phrasing from "strongly proven / complete" to "alleged / prima facie"; refined data-validity claims (15–20% valid per Kominfo; active numbers confirmed by experts).
+6. Flagged sample size discrepancy — 143.2 MB (media) vs. ~159 MB (paper) — as "to be confirmed against local archive".
+7. Defined CAPA T0 and mapped CAPA IDs to Table 5 of the paper.
+8. Labeled ISO/IEC 27001 control findings as "indicated" (OSINT desk-review, not a formal audit).
 
-## Terbuka (perlu tindakan Anda)
-1. EV-05..EV-08 dan hash SHA-256 seluruh bukti.
-2. UU 24/2013 Pasal 79 jo 95A: ancaman pidana belum diverifikasi ke teks resmi.
-3. UU ITE Pasal 15 (1) dan nomor pasal pidana (Pasal 46 untuk Ps 30) pasca-2024: cek teks.
-4. Status berlaku Permenkominfo 20/2016 saat ini.
-5. Rujukan [4] dan [5] di makalah: pastikan ada (DOI/URL).
-6. Typo email penulis kedua "stundent.upj.ac.id".
-7. Baris P08 pada pemetaan INF517 belum diisi (tidak ada di makalah).
-8. Perbarui makalah sendiri agar selaras dengan paket ini (ukuran data, pasal PP 71, validitas data).
+## Open Items (Action Required)
+1. Populate `EV-05..EV-08` and SHA-256 hashes for all evidence artifacts.
+2. Verify criminal penalties under Population Administration Law (UU 24/2013) Art. 79 jo. 95A against the official statutory text.
+3. Verify UU ITE Art. 15(1) and penalty article numbering (Art. 46 for Art. 30) post-Law 1/2024 against the official text.
+4. Confirm current legal enforcement status of Permenkominfo 20/2016.
+5. Verify existence and DOI/URLs of references [4] and [5] in the paper.
+6. Fix second author's email typo in the paper (`stundent.upj.ac.id` -> `student.upj.ac.id`).
+7. Complete row `P08` in the INF517 syllabus mapping (omitted from the paper).
+8. Align the manuscript itself with this package (dataset sizes, PP 71/2019 article numbers, data-validity caveats).

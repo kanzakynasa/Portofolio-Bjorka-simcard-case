@@ -1,12 +1,12 @@
-﻿Pertemuan,Topik,Relevansi,Alasan
-P01,Cyber governance & arsitektur regulasi,Sangat relevan,
-P02,Kontrak konsumen e-commerce / dark patterns,Tidak relevan,Bukan sengketa syarat langganan
-P03,Hukum IT forensik & standar bukti digital,Sangat relevan,
-P04,Tindak pidana siber UU ITE,Sangat relevan,
-P05,HAKI & lisensi software,Tidak relevan,Tidak ada sengketa hak cipta/lisensi
-P06,Kontrak TI & manajemen vendor,Sangat relevan,Aggregator & mitra
-P07,Audit kepatuhan & keamanan sistem,Sangat relevan,
-P08,(lengkapi dari silabus),,
-P09-P10,Cybersecurity consulting lab & IRAC,Sangat relevan,
-P11,Rezim pelindungan data pribadi,Sangat relevan,
-P12,Standar keamanan siber ISO/NIST,Sangat relevan,
+﻿Session,Topic,Relevance,Rationale
+P01,Cyber governance & regulatory architecture,Highly relevant,
+P02,E-commerce consumer contracts / dark patterns,Not relevant,Not a retail subscription terms dispute
+P03,IT forensic law & digital evidence standards,Highly relevant,
+P04,Cybercrime offenses under UU ITE,Highly relevant,
+P05,Intellectual property & software licensing,Not relevant,No copyright or open-source licensing dispute
+P06,IT contracts & vendor management,Highly relevant,Aggregators & third-party partners
+P07,Compliance audit & system security,Highly relevant,
+P08,(to be completed from syllabus),,
+P09-P10,Cybersecurity consulting lab & IRAC,Highly relevant,
+P11,Personal data protection regime,Highly relevant,
+P12,ISO/NIST cybersecurity standards,Highly relevant,

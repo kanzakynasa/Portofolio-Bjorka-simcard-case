@@ -1,8 +1,8 @@
-﻿Tanggal,Peristiwa,Aktor,ID Bukti,Keyakinan
-2017-10-31,Registrasi ulang SIM prabayar dimulai (PM Kominfo 12/2016 jo. 14/2017 & 21/2017),Kominfo,[1],Tinggi
-2022-08 (klaim),Data diklaim disalin pada Agustus 2022 (klaim Bjorka),Bjorka,EV-01,Rendah
-2022-08-31,Bjorka menawarkan 1.304.401.300 baris (87 GB tidak terkompresi; ~18 GB terkompresi) seharga US$50.000,Bjorka,EV-01,Tinggi (post); Rendah (atribusi)
-2022-09-01,"Sampel gratis diklaim 2.000.000 baris dirilis (berkas dilaporkan 143,2 MB; hitungan independen 1.597.830 baris)",Bjorka,EV-02,Tinggi
-2022-09-01,Siaran Pers No. 378 / bantahan: Kominfo tidak menyimpan database registrasi SIM; format data berbeda,Kominfo,EV-03,Tinggi
-2022-09-02,Pernyataan ATSI & MNO: tidak ditemukan akses ilegal di operator; struktur data tidak identik,ATSI/MNO,EV-04,Tinggi
-2022-09 (lanjutan),Saling bantah antarlembaga; tidak ada notifikasi tertulis ke subjek data tercatat dalam makalah,Multi-pihak,EV-03/04,Sedang
+﻿Date,Event,Actor,Evidence ID,Confidence
+2017-10-31,Mandatory prepaid SIM re-registration launched (PM Kominfo 12/2016 jo. 14/2017 & 21/2017),Kominfo,[1],High
+2022-08 (alleged),Data allegedly exfiltrated in August 2022 (Bjorka claim),Bjorka,EV-01,Low
+2022-08-31,"Bjorka offers 1,304,401,300 rows (87 GB uncompressed; ~18 GB compressed) for US$50,000",Bjorka,EV-01,High (post); Low (attribution)
+2022-09-01,"Free sample allegedly containing 2,000,000 rows released (reported 143.2 MB; independent count 1,597,830 rows)",Bjorka,EV-02,High
+2022-09-01,Press Release No. 378 / denial: Kominfo does not store SIM registration databases; format differs,Kominfo,EV-03,High
+2022-09-02,ATSI & MNO statement: no illegal access found at operators; data structure does not match internal DBs,ATSI / MNO,EV-04,High
+2022-09 (ongoing),Inter-agency finger-pointing; no written breach notification to data subjects recorded in paper,Multi-party,EV-03/04,Medium

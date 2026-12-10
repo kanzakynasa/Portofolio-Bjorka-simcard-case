@@ -1,10 +1,10 @@
-﻿ID,Tindakan,PIC,Prioritas,Target (relatif T0),Bukti Verifikasi,Risiko Terkait,Asal,Status
-CAPA-01,Rotasi kredensial & revokasi API token lama,SecOps MNO & Dukcapil,P1 Kritis,T0+24 jam,Log pencabutan token; konfigurasi WAF API,RSK-01,Tabel 5 baris 1,Open
-CAPA-02,Forensic sample matching log SMS 4444,Tim Forensik BSSN & MNO,P1 Kritis,T0+48 jam,Berita Acara Analisis Korelasi Hash,"RSK-01,04",Tabel 5 baris 2,Open
-CAPA-03,Dynamic data masking NIK + enkripsi data,DBA & Tim Pengembang,P2 Tinggi,T0+14 hari,Hasil uji query penyamaran 16 digit NIK,RSK-01,Tabel 5 baris 3,Open
-CAPA-04,Biometrik wajah wajib untuk penggantian SIM,VP Layanan Pelanggan MNO,P2 Tinggi,T0+30 hari,SOP gerai baru; log integrasi Dukcapil,RSK-02,Tabel 5 baris 4,Open
-CAPA-05,SIEM terpusat + log WORM 12 bulan,SecOps,P2 Tinggi,T0+60 hari (usulan),Konfigurasi & uji alert,RSK-03,Usulan (Tabel 4 RSK-03),Usulan
-CAPA-06,DLP pada egress boundary,Network Security,P2 Tinggi,T0+60 hari (usulan),Aturan DLP & uji,RSK-01,Usulan (A.8.12),Usulan
-CAPA-07,Moratorium & tinjau PKS pihak ketiga,Legal & Vendor Mgmt,P2 Tinggi,T0+30 hari (usulan),Daftar PKS tertinjau,RSK-04,Usulan (Saran 3.5B-2),Usulan
-CAPA-08,Inventaris aset & data flow registrasi SIM,GRC Office,P3 Sedang,T0+90 hari (usulan),Data flow diagram,RSK-01,Usulan,Usulan
-CAPA-09,Pusat Tanggap Krisis Privasi & playbook notifikasi,Kominfo/BSSN/MNO,P3 Sedang,T0+90 hari (usulan),Playbook; kanal publik,RSK-04,Usulan (Saran 3.5B-3),Usulan
+﻿ID,Action,PIC (Owner),Priority,Target (Relative to T0),Verification Evidence,Related Risk,Origin,Status
+CAPA-01,Credential rotation & revocation of legacy API tokens,MNO & Dukcapil SecOps,P1 Critical,T0+24 hours,Token revocation logs; API WAF configuration,RSK-01,Table 5 row 1,Open
+CAPA-02,Forensic sample matching against SMS 4444 logs,BSSN & MNO Forensics Team,P1 Critical,T0+48 hours,Official Hash Correlation Analysis Report,"RSK-01,04",Table 5 row 2,Open
+CAPA-03,Dynamic Data Masking (DDM) for NIK + data encryption,DBA & Engineering Team,P2 High,T0+14 days,Query test outputs verifying 16-digit NIK masking,RSK-01,Table 5 row 3,Open
+CAPA-04,Mandatory facial biometrics for SIM replacement,MNO VP of Customer Service,P2 High,T0+30 days,Updated retail SOP; Dukcapil integration logs,RSK-02,Table 5 row 4,Open
+CAPA-05,Centralized SIEM + 12-month immutable WORM logging,SecOps,P2 High,T0+60 days (proposed),SIEM configuration & alert test results,RSK-03,Proposed (Table 4 RSK-03),Proposed
+CAPA-06,DLP enforcement at network egress boundary,Network Security,P2 High,T0+60 days (proposed),DLP rule set & exfiltration test results,RSK-01,Proposed (A.8.12),Proposed
+CAPA-07,Moratorium & review of third-party data-sharing agreements (PKS),Legal & Vendor Mgmt,P2 High,T0+30 days (proposed),Register of reviewed third-party PKS agreements,RSK-04,Proposed (Advisory 3.5B-2),Proposed
+CAPA-08,SIM registration asset inventory & data-flow mapping,GRC Office,P3 Medium,T0+90 days (proposed),Approved data-flow diagrams,RSK-01,Proposed,Proposed
+CAPA-09,Privacy Crisis Response Center & notification playbook,Kominfo / BSSN / MNO,P3 Medium,T0+90 days (proposed),Published playbook; active public verification portal,RSK-04,Proposed (Advisory 3.5B-3),Proposed

@@ -1,7 +1,7 @@
-# Pemberitahuan Penanganan Data
+# Data Handling Notice
 
-- Dilarang mengunggah/mereplikasi dataset bocoran (EV-02) atau data pribadi (NIK, MSISDN, KK) ke repositori publik.
-- Bukti hanya direferensikan melalui ID, hash, dan deskripsi. Simpan arsip asli terenkripsi, offline, akses terbatas.
-- Jangan mencantumkan tautan langsung ke forum/penjual data.
-- Pada screenshot, masking seluruh data pribadi.
-- Hapus metadata dokumen (nama perangkat, jalur lokal) sebelum publikasi.
+- Do **not** upload or replicate the leaked dataset (`EV-02`) or any personal data (NIK, MSISDN, Family Card / KK numbers) to public repositories.
+- Reference evidence strictly by ID, cryptographic hash, and high-level description. Store original research archives encrypted, offline, and with restricted access.
+- Do not include direct links to dark-web forums or data brokers.
+- Mask all personally identifiable information (PII) in any screenshots.
+- Scrub document metadata (device names, local file paths) prior to publication.

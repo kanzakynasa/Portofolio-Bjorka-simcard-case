@@ -1,5 +1,5 @@
-﻿ID,Deskripsi,L (1-5),I (1-5),Skor Awal,Level,Mitigasi,CAPA,Status
-RSK-01,Eksfiltrasi data masal via API gateway agregator,4,5,20,Kritis,"Zero Trust API, mTLS, rate-limit ketat, DDM","CAPA-01,03",Open
-RSK-02,SIM swap fraud masal terhadap nasabah perbankan,4,5,20,Kritis,Verifikasi biometrik liveness wajah di gerai,CAPA-04,Open
-RSK-03,Ketiadaan jejak audit forensik terpusat (log invisibility),4,4,16,Tinggi,"SIEM terpusat, log WORM immutable 12 bulan",CAPA-05,Open
-RSK-04,Class action & sanksi denda administratif,3,4,12,Sedang,"Notifikasi transparan, kanal verifikasi","CAPA-02,09",Open
+ID,Risk Description,L (1-5),I (1-5),Inherent Score,Level,Mitigation,CAPA,Owner,Residual L,Residual I,Residual Score,Status
+RSK-01,Bulk data exfiltration via aggregator API gateway,4,5,20,Critical,"Zero Trust API, mTLS, strict rate-limiting, DDM","CAPA-01,03",,,,,Open
+RSK-02,Mass SIM swap fraud targeting banking customers,4,5,20,Critical,Mandatory facial liveness biometric verification at operator outlets,CAPA-04,,,,,Open
+RSK-03,Lack of centralized forensic audit trails (log invisibility),4,4,16,High,"Centralized SIEM, 12-month immutable WORM logging",CAPA-05,,,,,Open
+RSK-04,Class-action lawsuits & administrative regulatory fines,3,4,12,Medium,"Transparent breach notification, public verification channel","CAPA-02,09",,,,,Open

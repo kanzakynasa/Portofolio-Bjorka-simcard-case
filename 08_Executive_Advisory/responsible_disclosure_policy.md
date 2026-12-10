@@ -1,9 +1,9 @@
-# Kebijakan Responsible Disclosure (templat)
+# Responsible Disclosure Policy (Template)
 
-1. **Lingkup:** sistem registrasi SIM, API gateway, dan aset terkait milik penyelenggara.
-2. **Kanal pelaporan:** security@[domain] (PGP), batas respons: konfirmasi 3x24 jam.
-3. **Aturan pelapor:** tidak mengunduh/menyimpan data pribadi melebihi bukti minimal; tidak menjual/menyebarkan; tidak merusak layanan.
-4. **Komitmen penyelenggara:** tidak menuntut pelapor beritikad baik; triase 7 hari; perbaikan sesuai tingkat keparahan; kredit publik atas persetujuan.
-5. **Notifikasi:** subjek data & otoritas diberi tahu sesuai batas waktu regulasi (benchmark: 72 jam).
-6. **Pengungkapan publik:** setelah perbaikan atau maksimal 90 hari, dikoordinasikan.
-7. **Catatan hukum:** konsultasikan dengan penasihat hukum mengenai Pasal 30/32 UU ITE dan jaminan safe harbor.
+1. **Scope:** SIM card registration systems, API gateways, and related operator/regulator infrastructure.
+2. **Reporting channel:** `security@[domain]` (PGP-encrypted); initial acknowledgment SLA: within 3x24 hours.
+3. **Researcher rules:** Do not download or retain personal data beyond minimal proof-of-concept; do not sell or redistribute data; do not disrupt production services.
+4. **Operator commitments:** Safe harbor for good-faith researchers; triage within 7 days; severity-based remediation; coordinated public credit upon mutual consent.
+5. **Breach notification:** Notify affected data subjects and supervisory authorities within statutory deadlines (benchmark: 72 hours).
+6. **Public disclosure:** Coordinated disclosure following remediation or after a maximum of 90 days.
+7. **Legal note:** Consult legal counsel regarding UU ITE Articles 30/32 and formal safe-harbor protections.

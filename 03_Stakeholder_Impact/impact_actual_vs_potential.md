@@ -1,12 +1,12 @@
-# Dampak Aktual vs Potensial
+# Actual vs. Potential Impact
 
-## Aktual (sudah terjadi)
-1. Kerahasiaan sampel ~1,6–2 juta rekaman (klaim; validitas parsial) terkompromi di ruang publik; tidak dapat ditarik kembali.
-2. Krisis reputasi dan turunnya kepercayaan pada kebijakan registrasi SIM.
-3. Biaya anggaran dan jam kerja darurat gugus tugas keamanan siber (bukti kuantitatif belum dilampirkan).
+## Actual Impact (Already Occurred)
+1. Confidentiality of the ~1.6–2 million-row public sample (alleged; partially validated) is permanently compromised in the public domain and cannot be recalled.
+2. Reputational crisis and erosion of public trust in Indonesia's mandatory SIM registration policy.
+3. Emergency budget allocation and response hours for the national cybersecurity task force (quantitative figures not yet attached).
 
-## Potensial
-1. SIM swap fraud terorganisir untuk membajak OTP perbankan.
-2. Spear smishing / rekayasa sosial tertarget.
-3. Penyalahgunaan NIK untuk pinjol ilegal dan rekening penampung pencucian uang.
-4. Eksposur populasi lebih luas **jika** klaim 1,3 miliar baris terbukti (belum terverifikasi; catatan: satu NIK dapat mewakili banyak nomor SIM).
+## Potential Impact (Downstream Risks)
+1. Organized SIM swap fraud targeting banking One-Time Passwords (OTPs).
+2. Spear smishing and targeted social-engineering campaigns.
+3. Misuse of exposed NIKs for illegal online loan registrations (*pinjol ilegal*) and mule bank accounts for money laundering.
+4. Broader population-scale exposure **if** the 1.3-billion-row claim is substantiated (unverified; note that a single NIK may correspond to multiple SIM numbers).
