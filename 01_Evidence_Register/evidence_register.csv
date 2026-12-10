@@ -3,7 +3,3 @@ EV-01,Postingan forum Breached.to oleh 'Bjorka',2022-08-31,Tinggi (otentisitas p
 EV-02,File sampel CSV (klaim 2.000.000 baris),2022-09-01,Sedang-Tinggi (artefak nyata; validitas sebagian),"Memuat NIK, MSISDN, operator, tgl registrasi plaintext","Hanya ~0,15% dari klaim 1,3 miliar; validitas penuh belum terbukti","Ukuran berkas: 143,2 MB (detikInet) vs ~159 MB (makalah) — samakan dengan hash/ukuran arsip Anda. Jumlah baris independen 1.597.830. Pejabat Kominfo menyebut 15-20% sampel valid (Katadata) — bertentangan dengan klaim 'seluruhnya valid'.",(isi),Perlu dikonfirmasi
 EV-03,Siaran Pers No. 378 Kemenkominfo,2022-09-01,Tinggi (dokumen resmi),Kominfo menyatakan tidak menyimpan database registrasi SIM,Tidak ada audit trail teknis terbuka,Bantahan Kominfo juga dilaporkan Bisnis.com 1 Sep 2022.,(isi),Lengkap
 EV-04,Pernyataan bersama ATSI & MNO,2022-09-02,Tinggi (pernyataan industri),Operator menyatakan struktur data tidak identik DB internal,Tidak ada log akses API MNO-Dukcapil yang diaudit publik,Liputan6: ATSI tidak menemukan akses ilegal di operator.,(isi),Lengkap
-EV-05,BELUM DIISI — makalah menyebut rilis BSSN/Polri tanpa rincian,,,,,"Lengkapi dari berkas proyek (judul, tanggal, URL, hash).",,KOSONG
-EV-06,BELUM DIISI,,,,,,,KOSONG
-EV-07,BELUM DIISI,,,,,,,KOSONG
-EV-08,BELUM DIISI,,,,,,,KOSONG

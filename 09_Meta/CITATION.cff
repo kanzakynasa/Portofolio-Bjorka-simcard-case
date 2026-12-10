@@ -2,9 +2,9 @@ cff-version: 1.2.0
 message: "Jika memakai paket ini, mohon sitasi."
 title: "Paket GRC - Kebocoran Data Registrasi Kartu SIM Nasional 2022"
 authors:
-  - family-names: Saleh
+  - last-names: Saleh
     given-names: Zaky Naufal
-  - family-names: Salomon
+  - last-names: Salomon
     given-names: Rafael Octo
 version: 1.1.0
 date-released: 2026-12-10

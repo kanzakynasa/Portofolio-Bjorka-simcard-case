@@ -24,6 +24,3 @@ CSV dapat dibuka di Excel/Google Sheets (UTF-8). Integritas: `sha256sum -c SHA25
 ## PERINGATAN PENANGANAN DATA
 Repositori ini **tidak boleh** memuat sampel 2.000.000 rekaman (EV-02) atau data pribadi apa pun (NIK, MSISDN, KK).
 Lihat `09_Meta/DATA_HANDLING_NOTICE.md`.
-
-## Item yang MASIH terbuka sebelum publikasi final
-Lihat bagian "Terbuka" di `09_Meta/CATATAN_VERIFIKASI.md` (EV-05..08, hash bukti, Pasal 95A Adminduk, Pasal 15 UU ITE pasca-2024, rujukan [4][5]).
