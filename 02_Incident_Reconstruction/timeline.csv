@@ -1,7 +1,8 @@
 ﻿Tanggal,Peristiwa,Aktor,ID Bukti,Keyakinan
-2017,Kewajiban registrasi SIM prabayar (NIK+KK) berlaku (PM Kominfo 12/2016 jo. 14/2017 & 21/2017),Kominfo,[1],Tinggi
-2022-08-31,"Bjorka menawarkan 1,3 miliar data registrasi SIM (87 GB) di Breached.to",Bjorka,EV-01,Tinggi (post); Rendah (atribusi)
-2022-09-01,Rilis sampel 2.000.000 baris (~159 MB) sebagai proof of concept,Bjorka,EV-02,Tinggi
-2022-09-01,Siaran Pers No. 378: Kominfo tidak menyimpan database registrasi SIM,Kominfo,EV-03,Tinggi
-2022-09-02,Pernyataan bersama ATSI & MNO: struktur data tidak identik DB internal,ATSI/MNO,EV-04,Tinggi
-2022-09 (lanjutan),Saling bantah antarlembaga; tidak ada notifikasi resmi ke subjek data,Multi-pihak,EV-03/04,Sedang
+2017-10-31,Registrasi ulang SIM prabayar dimulai (PM Kominfo 12/2016 jo. 14/2017 & 21/2017),Kominfo,[1],Tinggi
+2022-08 (klaim),Data diklaim disalin pada Agustus 2022 (klaim Bjorka),Bjorka,EV-01,Rendah
+2022-08-31,Bjorka menawarkan 1.304.401.300 baris (87 GB tidak terkompresi; ~18 GB terkompresi) seharga US$50.000,Bjorka,EV-01,Tinggi (post); Rendah (atribusi)
+2022-09-01,"Sampel gratis diklaim 2.000.000 baris dirilis (berkas dilaporkan 143,2 MB; hitungan independen 1.597.830 baris)",Bjorka,EV-02,Tinggi
+2022-09-01,Siaran Pers No. 378 / bantahan: Kominfo tidak menyimpan database registrasi SIM; format data berbeda,Kominfo,EV-03,Tinggi
+2022-09-02,Pernyataan ATSI & MNO: tidak ditemukan akses ilegal di operator; struktur data tidak identik,ATSI/MNO,EV-04,Tinggi
+2022-09 (lanjutan),Saling bantah antarlembaga; tidak ada notifikasi tertulis ke subjek data tercatat dalam makalah,Multi-pihak,EV-03/04,Sedang

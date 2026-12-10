@@ -1,7 +1,10 @@
-# Paket GRC — Kebocoran Data Registrasi Kartu SIM Nasional 2022 (Bjorka)
+# Paket GRC v1.1 — Kebocoran Data Registrasi Kartu SIM Nasional 2022 (Bjorka)
 
 Pendamping makalah JITUS: *Rekonstruksi Insiden, Analisis Bukti Digital, dan Penilaian Kepatuhan Hukum-GRC
 pada Kasus Kebocoran Data Registrasi Kartu SIM Nasional 2022* (Z. N. Saleh, R. O. Salomon — UPJ, MK INF517).
+
+**v1.1:** angka ukuran data diseragamkan, rujukan pasal dikoreksi berdasarkan sumber resmi/sekunder tepercaya,
+klaim validitas data diperhalus, T0 CAPA didefinisikan. Rincian: `CHANGELOG.md`, `09_Meta/CATATAN_VERIFIKASI.md`, `09_Meta/SUMBER_VERIFIKASI.md`.
 
 ## Struktur folder
 | Folder | Isi | Bagian makalah |
@@ -14,13 +17,13 @@ pada Kasus Kebocoran Data Registrasi Kartu SIM Nasional 2022* (Z. N. Saleh, R. O
 | 06_Risk_Register | Risk register (skor dihitung L x I) | 3.4 (D) |
 | 07_CAPA | Roadmap tindakan korektif & preventif | 3.5 (E) |
 | 08_Executive_Advisory | Ringkasan eksekutif, kebijakan responsible disclosure | 3.5 (E) |
-| 09_Meta | Panduan metodologi, catatan verifikasi, lisensi, sitasi | — |
+| 09_Meta | Metodologi, catatan & sumber verifikasi, lisensi, sitasi | — |
 
-File CSV dapat dibuka di Excel/Google Sheets (UTF-8). Verifikasi integritas: `sha256sum -c SHA256SUMS.txt`.
+CSV dapat dibuka di Excel/Google Sheets (UTF-8). Integritas: `sha256sum -c SHA256SUMS.txt`.
 
 ## PERINGATAN PENANGANAN DATA
-Repositori ini **tidak boleh** memuat berkas sampel 2.000.000 rekaman (EV-02) ataupun data pribadi apa pun
-(NIK, MSISDN). Lihat `09_Meta/DATA_HANDLING_NOTICE.md`.
+Repositori ini **tidak boleh** memuat sampel 2.000.000 rekaman (EV-02) atau data pribadi apa pun (NIK, MSISDN, KK).
+Lihat `09_Meta/DATA_HANDLING_NOTICE.md`.
 
-## Catatan yang perlu dicek sebelum publikasi
-Lihat `09_Meta/CATATAN_VERIFIKASI.md` (beberapa angka dan nomor pasal di makalah perlu dikonfirmasi).
+## Item yang MASIH terbuka sebelum publikasi final
+Lihat bagian "Terbuka" di `09_Meta/CATATAN_VERIFIKASI.md` (EV-05..08, hash bukti, Pasal 95A Adminduk, Pasal 15 UU ITE pasca-2024, rujukan [4][5]).

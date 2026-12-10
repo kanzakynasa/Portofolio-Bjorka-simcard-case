@@ -1,0 +1,6 @@
+*.csv.bak
+*.zip
+.DS_Store
+raw_evidence/
+*leak*
+*sample*.csv
