@@ -1,3 +1,3 @@
-**Definisi T0:** waktu ketika pimpinan insiden (incident commander) menetapkan insiden terkonfirmasi dan memulai rencana CAPA — makalah tidak mendefinisikannya.
-Bila dikaitkan kasus 2022, T0 yang wajar = 1 September 2022 (rilis sampel dan bantahan resmi), namun tetapkan oleh organisasi.
-CAPA-01..04 berasal dari Tabel 5 makalah; CAPA-05..09 usulan turunan dan target waktunya adalah saran, bukan keputusan.
+**Definition of T0:** The timestamp when the Incident Commander confirms the incident and initiates the CAPA plan (not explicitly defined in the paper).
+In the context of the 2022 case, a reasonable T0 is September 1, 2022 (public sample release and initial official statements), though T0 should formally be set by the owning organization.
+`CAPA-01..04` originate directly from Table 5 of the paper; `CAPA-05..09` are derived proposals whose target timelines are recommendations rather than binding decisions.

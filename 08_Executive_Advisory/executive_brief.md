@@ -1,13 +1,13 @@
-# Ringkasan Eksekutif (1 halaman)
+# Executive Brief (1 Page)
 
-**Apa yang terjadi:** 31 Agu 2022 Bjorka menawarkan 1.304.401.300 baris data registrasi SIM (87 GB tidak terkompresi) seharga US$50.000; 1 Sep 2022 sampel diklaim 2 juta baris dirilis. Sampel memuat NIK, MSISDN, operator, tanggal registrasi dalam plaintext.
+**What happened:** On August 31, 2022, threat actor "Bjorka" advertised 1,304,401,300 SIM card registration records (87 GB uncompressed) for US$50,000; on September 1, 2022, an alleged 2-million-row sample was released containing NIK, MSISDN, telecom operator, and registration date in plaintext.
 
-**Kesimpulan kunci:** (1) Data sebagian nyata (nomor aktif pada uji acak; Kominfo menyebut 15-20% sampel valid). (2) Data multi-operator dalam satu tabel mengindikasikan titik agregasi pusat. (3) Titik peretasan spesifik BELUM terbukti tanpa log egress.
+**Key conclusions:** (1) The dataset is partially authentic (random checks confirmed active numbers; Kominfo stated 15–20% of the sample was valid). (2) Multi-operator records in one table indicate a central aggregation point. (3) The exact breach point is NOT proven without verified network egress logs.
 
-**Celah kontrol (terindikasi):** A.8.24, A.8.11, A.8.16, A.8.12.
+**Indicated ISO/IEC 27001:2022 control gaps:** `A.8.24` (Cryptography), `A.8.11` (Data Masking), `A.8.16` (Monitoring Activities), `A.8.12` (Data Leakage Prevention).
 
-**Keputusan yang diminta:**
-1. Hentikan pengiriman `NIK#KK#` via SMS 4444 plaintext; beralih ke aplikasi terotentikasi + biometrik.
-2. Moratorium & tinjau seluruh PKS pihak ketiga/aggregator/gerai non-resmi.
-3. Bentuk Pusat Tanggap Krisis Privasi; hentikan saling bantah publik.
-4. Jangka menengah: identitas terdesentralisasi / zero-knowledge proof.
+**Executive decisions requested:**
+1. Phase out plaintext `NIK#KK#` registration via SMS 4444; transition to authenticated mobile apps with end-to-end encryption and biometric verification.
+2. Impose a moratorium and review all third-party, aggregator, and unofficial retail data-sharing agreements (PKS).
+3. Establish a Privacy Crisis Response Center and end public inter-agency finger-pointing.
+4. Medium-term architecture: migrate toward Decentralized Identity / Zero-Knowledge Proof verification.

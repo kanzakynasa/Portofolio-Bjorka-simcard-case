@@ -1,9 +1,9 @@
-﻿ID,Sumber Artefak,Tanggal,Status Validitas,Fakta yang Didukung,Evidence Gap,Catatan Verifikasi v1.1,Hash SHA-256,Status Entri
-EV-01,Postingan forum Breached.to oleh 'Bjorka',2022-08-31,Tinggi (otentisitas post); Rendah (atribusi aktor),Klaim penjualan 1.304.401.300 baris data registrasi SIM; 87 GB tidak terkompresi; harga US$50.000,Bukan bukti asal server; klaim verbal rentan false-flag,Ukuran 87 GB = tidak terkompresi; ~18 GB terkompresi (laporan media). Lihat SUMBER_VERIFIKASI.,(isi),Lengkap
-EV-02,File sampel CSV (klaim 2.000.000 baris),2022-09-01,Sedang-Tinggi (artefak nyata; validitas sebagian),"Memuat NIK, MSISDN, operator, tgl registrasi plaintext","Hanya ~0,15% dari klaim 1,3 miliar; validitas penuh belum terbukti","Ukuran berkas: 143,2 MB (detikInet) vs ~159 MB (makalah) — samakan dengan hash/ukuran arsip Anda. Jumlah baris independen 1.597.830. Pejabat Kominfo menyebut 15-20% sampel valid (Katadata) — bertentangan dengan klaim 'seluruhnya valid'.",(isi),Perlu dikonfirmasi
-EV-03,Siaran Pers No. 378 Kemenkominfo,2022-09-01,Tinggi (dokumen resmi),Kominfo menyatakan tidak menyimpan database registrasi SIM,Tidak ada audit trail teknis terbuka,Bantahan Kominfo juga dilaporkan Bisnis.com 1 Sep 2022.,(isi),Lengkap
-EV-04,Pernyataan bersama ATSI & MNO,2022-09-02,Tinggi (pernyataan industri),Operator menyatakan struktur data tidak identik DB internal,Tidak ada log akses API MNO-Dukcapil yang diaudit publik,Liputan6: ATSI tidak menemukan akses ilegal di operator.,(isi),Lengkap
-EV-05,BELUM DIISI — makalah menyebut rilis BSSN/Polri tanpa rincian,,,,,"Lengkapi dari berkas proyek (judul, tanggal, URL, hash).",,KOSONG
-EV-06,BELUM DIISI,,,,,,,KOSONG
-EV-07,BELUM DIISI,,,,,,,KOSONG
-EV-08,BELUM DIISI,,,,,,,KOSONG
+﻿ID,Artifact Source,Date,Validity Status,Supported Facts,Evidence Gap,v1.1 Verification Notes,SHA-256 Hash,Entry Status
+EV-01,Breached.to forum post by 'Bjorka',2022-08-31,High (post authenticity); Low (actor attribution),"Alleged sale of 1,304,401,300 SIM registration rows; 87 GB uncompressed; US$50,000 asking price",Not proof of origin server; threat-actor claims vulnerable to false-flag,87 GB = uncompressed; ~18 GB compressed (media reports). See SUMBER_VERIFIKASI.md.,(to be filled),Complete
+EV-02,"CSV sample file (claimed 2,000,000 rows)",2022-09-01,Medium-High (real artifact; partial validity),"Contains plaintext NIK, MSISDN, operator, and registration date",Only ~0.15% of claimed 1.3B rows; full dataset validity unproven,"File size: 143.2 MB (detikInet) vs. ~159 MB (paper) — confirm against archive hash/size. Independent row count: 1,597,830. Kominfo officials cited 15–20% sample validity (Katadata), contradicting '100% valid' claims.",(to be filled),Needs confirmation
+EV-03,Kominfo Press Release No. 378,2022-09-01,High (official government document),Kominfo stated it does not store SIM registration databases,No public technical audit trail disclosed,Kominfo's denial also reported by Bisnis.com on 1 Sep 2022.,(to be filled),Complete
+EV-04,Joint Statement by ATSI & MNOs,2022-09-02,High (official industry statement),Operators stated data structure did not match internal databases,No publicly audited MNO-Dukcapil API access logs,Liputan6: ATSI reported finding no unauthorized access across telecom operators.,(to be filled),Complete
+EV-05,NOT YET POPULATED — paper references BSSN/Polri releases without details,,,,,"Complete from project records (title, date, URL, hash).",,EMPTY
+EV-06,NOT YET POPULATED,,,,,,,EMPTY
+EV-07,NOT YET POPULATED,,,,,,,EMPTY
+EV-08,NOT YET POPULATED,,,,,,,EMPTY

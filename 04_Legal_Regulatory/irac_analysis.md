@@ -1,19 +1,19 @@
-# Analisis IRAC (v1.1)
+# IRAC Legal Analysis (v1.1)
 
-## Isu 1 — Pertanggungjawaban pidana pelaku
-- **Issue:** Apakah penyebaran data registrasi SIM oleh Bjorka memenuhi delik UU ITE?
-- **Rule:** UU ITE Pasal 30 dan 32 (versi UU 19/2016 saat tempus delicti; kedua pasal tetap ada di UU 1/2024); UU 24/2013 Pasal 79 jo 95A.
-- **Application:** Unggahan dan sampel plaintext (EV-01, EV-02) menunjukkan pengungkapan data ke publik. Pasal 30 memerlukan bukti jalur akses ilegal yang belum tersedia (lihat batas inferensi).
-- **Conclusion:** Pasal 32 dan Adminduk: dugaan kuat (prima facie). Pasal 30: perlu bukti log. Yurisdiksi: server luar negeri -> Budapest Convention/MLA.
+## Issue 1 — Criminal Liability of the Threat Actor
+- **Issue:** Does Bjorka's dissemination of SIM card registration data satisfy criminal offenses under Indonesia's Electronic Information and Transactions Law (UU ITE)?
+- **Rule:** UU ITE Articles 30 and 32 (Law 19/2016 version applicable at *tempus delicti*; both articles remain in Law 1/2024); Population Administration Law (UU 24/2013) Article 79 jo. Article 95A.
+- **Application:** The forum listing and plaintext sample (`EV-01`, `EV-02`) demonstrate unauthorized public disclosure of electronic data. Article 30 requires proof of unauthorized system access, which is not yet available in public artifacts (see `01_Evidence_Register/inference_limits.md`).
+- **Conclusion:** Article 32 and the Population Administration Law show strong *prima facie* allegations. Article 30 requires corroborating intrusion/access logs. Cross-border server hosting triggers Budapest Convention / Mutual Legal Assistance (MLA) mechanisms.
 
-## Isu 2 — Kewajiban PSE penyelenggara
-- **Issue:** Apakah PSE terkait lalai menjaga keandalan dan keamanan sistem?
-- **Rule:** UU ITE Pasal 15(1); PP 71/2019; Peraturan BSSN 4/2021.
-- **Application:** Data multi-operator berformat plaintext keluar dari titik agregasi (EV-02); kontrol kriptografi, masking, DLP tidak terindikasi (lihat 05_Compliance_Controls).
-- **Conclusion:** Kegagalan keandalan sistem terindikasi; entitas bertanggung jawab belum dapat ditetapkan tanpa audit forensik.
+## Issue 2 — Obligations of Electronic System Operators (PSE)
+- **Issue:** Did the relevant Electronic System Operators (PSE) fail to maintain reliable and secure electronic systems?
+- **Rule:** UU ITE Article 15(1); Government Regulation (PP) No. 71/2019; BSSN Regulation No. 4/2021.
+- **Application:** Plaintext multi-operator records surfaced from an apparent aggregation point (`EV-02`); cryptographic protection, data masking, and DLP controls are not indicated (see `05_Compliance_Controls/`).
+- **Conclusion:** System reliability failure is indicated; however, the specific responsible entity cannot be conclusively established without an internal forensic audit.
 
-## Isu 3 — Notifikasi insiden
-- **Issue:** Apakah ada pemberitahuan kepada subjek data?
-- **Rule:** PP 71/2019 Pasal 14(5) (pemberitahuan tertulis); Permenkominfo 20/2016 Pasal 28c (14 hari); PP 71 Pasal 24(3) (pengamanan & pelaporan). Tolok ukur: GDPR Art. 33 (72 jam); UU PDP (3x24 jam, tidak berlaku surut).
-- **Application:** Respons publik Sep 2022 berupa bantahan antarlembaga; notifikasi tertulis ke subjek data tidak tercatat dalam bukti.
-- **Conclusion:** Dugaan pelanggaran administratif; defisit akuntabilitas dibanding GDPR Art. 5(2).
+## Issue 3 — Incident Notification
+- **Issue:** Were affected data subjects notified of the personal data protection failure?
+- **Rule:** PP 71/2019 Article 14(5) (written notification); Permenkominfo 20/2016 Article 28(c) (14-day deadline); PP 71/2019 Article 24(3) (incident containment & reporting). Benchmarks: EU GDPR Article 33 (72 hours); UU PDP No. 27/2022 (3x24 hours, non-retroactive).
+- **Application:** Public responses in September 2022 consisted primarily of inter-agency denials; no written notification to affected data subjects is recorded in public evidence.
+- **Conclusion:** Alleged administrative non-compliance and a clear accountability gap compared to EU GDPR Article 5(2).

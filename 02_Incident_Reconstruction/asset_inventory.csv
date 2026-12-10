@@ -1,4 +1,4 @@
-﻿ID Aset,Aset,Klasifikasi,Pemilik (dugaan),Data Sensitif
-AST-01,National SIM Card Registration Aggregated Database,Rahasia,Kominfo/MNO/aggregator (tidak terkonfirmasi),"NIK, MSISDN, operator, tgl registrasi"
-AST-02,Master Data Kependudukan NIK,Rahasia,Ditjen Dukcapil,"NIK, data kependudukan"
-AST-03,Repositori log provisioning operator seluler,Terbatas,MNO,"MSISDN, log aktivasi"
+﻿Asset ID,Asset,Classification,Owner (Presumed),Sensitive Data
+AST-01,National SIM Card Registration Aggregated Database,Confidential,Kominfo / MNO / aggregator (unconfirmed),"NIK, MSISDN, operator, registration date"
+AST-02,National Civil Registry Master Data (NIK),Confidential,Directorate General of Dukcapil,"NIK, civil registration data"
+AST-03,Mobile Operator Provisioning Log Repository,Restricted,MNOs,"MSISDN, activation logs"

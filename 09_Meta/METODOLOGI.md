@@ -1,2 +1,2 @@
-Kerangka: NIST SP 800-61 Rev.2 (penanganan insiden), ISO/IEC 27037:2012 (bukti digital), IRAC (analisis hukum), ISO/IEC 27001:2022 Annex A (kontrol), NIST CSF 2.0.
-Alur: Intake & triage bukti -> verifikasi & disiplin inferensi -> pemetaan hukum -> penilaian kontrol & risiko -> CAPA.
+Frameworks: NIST SP 800-61 Rev. 2 (incident handling), ISO/IEC 27037:2012 (digital evidence), IRAC (legal analysis), ISO/IEC 27001:2022 Annex A (controls), NIST CSF 2.0.
+Workflow: Evidence intake & triage -> verification & inference discipline -> legal mapping -> control & risk assessment -> CAPA roadmap.

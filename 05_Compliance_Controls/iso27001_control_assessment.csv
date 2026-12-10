@@ -1,5 +1,5 @@
-﻿Kontrol (Annex A 2022),Nama,"Temuan (desk review, berbasis inferensi dari EV-02)",Status,Bukti,Rekomendasi,ID CAPA
-A.8.24,Use of cryptography,NIK & MSISDN tampil plaintext pada artefak bocor; tidak diketahui apakah at-rest terenkripsi (data bocor dalam bentuk CSV terbaca),Non-Compliant Mayor (terindikasi),EV-02,Enkripsi at-rest & in-transit; manajemen kunci/HSM,CAPA-03
-A.8.11,Data masking,Seluruh 16 digit NIK terbuka pada artefak,Non-Compliant Mayor (terindikasi),EV-02,DDM/tokenisasi NIK,CAPA-03
-A.8.16,Monitoring activities,Tidak ada indikasi deteksi bulk query/exfiltration (inferensi dari ukuran 87 GB tidak terkompresi),Non-Compliant Kritis (terindikasi),"EV-01,02",SIEM + UEBA + alert volume kueri,CAPA-05
-A.8.12,Data leakage prevention,Tidak ada indikasi DLP egress menghentikan transmisi data 87 GB (tidak terkompresi; ~18 GB terkompresi),Non-Compliant Mayor (terindikasi),EV-01,"DLP egress, ambang volume, segmentasi",CAPA-06
+﻿Control (Annex A 2022),Control Name,"Finding (Desk Review, Inferred from EV-02)",Status,Evidence,Recommendation,CAPA ID
+A.8.24,Use of cryptography,NIK & MSISDN appeared in plaintext in leaked artifact; unclear whether data at rest was encrypted (leaked as readable CSV),Major Non-Compliance (indicated),EV-02,At-rest & in-transit encryption; key management / HSM,CAPA-03
+A.8.11,Data masking,Full 16-digit NIK exposed unmasked in leaked artifact,Major Non-Compliance (indicated),EV-02,Dynamic Data Masking (DDM) / NIK tokenization,CAPA-03
+A.8.16,Monitoring activities,No indication of bulk-query or exfiltration detection (inferred from 87 GB uncompressed scale),Critical Non-Compliance (indicated),"EV-01,02",SIEM + UEBA + query-volume alerting,CAPA-05
+A.8.12,Data leakage prevention,No indication of egress DLP blocking outbound 87 GB transfer (uncompressed; ~18 GB compressed),Major Non-Compliance (indicated),EV-01,"Egress DLP, volume thresholds, network segmentation",CAPA-06
