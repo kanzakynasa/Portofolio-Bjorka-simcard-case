@@ -18,6 +18,7 @@ klaim validitas data diperhalus, T0 CAPA didefinisikan. Rincian: `CHANGELOG.md`,
 | 07_CAPA | Roadmap tindakan korektif & preventif | 3.5 (E) |
 | 08_Executive_Advisory | Ringkasan eksekutif, kebijakan responsible disclosure | 3.5 (E) |
 | 09_Meta | Metodologi, catatan & sumber verifikasi, lisensi, sitasi | — |
+| 10_Paper_and_Presentation | Makalah lengkap JITUS (PDF), slide presentasi (PDF), tautan video YouTube | Seluruh makalah |
 
 CSV dapat dibuka di Excel/Google Sheets (UTF-8). Integritas: `sha256sum -c SHA256SUMS.txt`.
 
