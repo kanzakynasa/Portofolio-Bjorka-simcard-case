@@ -1,11 +1,11 @@
 cff-version: 1.2.0
-message: "If you use this GRC portfolio package, please cite it as below."
-title: "GRC Package - 2022 Indonesian National SIM Card Registration Data Breach"
+message: "If you reference this independent academic case-study GRC package, please cite it as below."
+title: "Alleged Breach of 1.3 Billion SIM Card Registration Records: Digital Forensic Analysis, Cyber Law, and GRC Assessment"
 authors:
-  - last-names: Saleh
+  - family-names: Saleh
     given-names: Zaky Naufal
-  - last-names: Salomon
+  - family-names: Salomon
     given-names: Rafael Octo
-version: 1.1.0
+version: 1.2.0
 date-released: 2026-12-10
 license: CC-BY-4.0

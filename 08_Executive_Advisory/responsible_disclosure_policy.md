@@ -1,9 +1,9 @@
-# Responsible Disclosure Policy (Template)
+# Responsible Disclosure Policy (Governance Template)
 
-1. **Scope:** SIM card registration systems, API gateways, and related operator/regulator infrastructure.
-2. **Reporting channel:** `security@[domain]` (PGP-encrypted); initial acknowledgment SLA: within 3x24 hours.
-3. **Researcher rules:** Do not download or retain personal data beyond minimal proof-of-concept; do not sell or redistribute data; do not disrupt production services.
-4. **Operator commitments:** Safe harbor for good-faith researchers; triage within 7 days; severity-based remediation; coordinated public credit upon mutual consent.
-5. **Breach notification:** Notify affected data subjects and supervisory authorities within statutory deadlines (benchmark: 72 hours).
-6. **Public disclosure:** Coordinated disclosure following remediation or after a maximum of 90 days.
-7. **Legal note:** Consult legal counsel regarding UU ITE Articles 30/32 and formal safe-harbor protections.
+1. **Scope:** SIM card registration portals, validation API gateways, and designated supporting systems operated by participating Electronic System Operators (PSE).
+2. **Encrypted Reporting Channel:** `security@[domain]` with published PGP key; acknowledgment target within 3x24 hours.
+3. **Good-Faith Researcher Rules (Zero-PII):** Do not download, retain, or exfiltrate personal data beyond minimal sanitized proof of vulnerability; never sell or publish PII; avoid service degradation.
+4. **Organization Commitments:** Legal safe-harbor assurance for good-faith reports complying with policy scope; initial triage within 7 days; risk-prioritized remediation; optional public acknowledgment upon mutual consent.
+5. **Regulatory Notification Alignment:** Where a verified vulnerability reveals an actual personal data protection failure, trigger statutory written notification workflows (benchmark: 3x24 hours under UU PDP Art. 46).
+6. **Coordinated Disclosure:** Public technical advisories released only after remediation verification or mutually agreed coordination window (e.g., up to 90 days), with all PII and internal sensitive paths scrubbed.
+7. **Legal Alignment:** Align safe-harbor terms with Indonesian legal counsel regarding UU ITE (Law 11/2008 jo. Law 19/2016 & Law 1/2024 Articles 30/32) and UU PDP No. 27/2022.

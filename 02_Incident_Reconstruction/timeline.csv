@@ -1,8 +1,9 @@
-﻿Date,Event,Actor,Evidence ID,Confidence
-2017-10-31,Mandatory prepaid SIM re-registration launched (PM Kominfo 12/2016 jo. 14/2017 & 21/2017),Kominfo,[1],High
-2022-08 (alleged),Data allegedly exfiltrated in August 2022 (Bjorka claim),Bjorka,EV-01,Low
-2022-08-31,"Bjorka offers 1,304,401,300 rows (87 GB uncompressed; ~18 GB compressed) for US$50,000",Bjorka,EV-01,High (post); Low (attribution)
-2022-09-01,"Free sample allegedly containing 2,000,000 rows released (reported 143.2 MB; independent count 1,597,830 rows)",Bjorka,EV-02,High
-2022-09-01,Press Release No. 378 / denial: Kominfo does not store SIM registration databases; format differs,Kominfo,EV-03,High
-2022-09-02,ATSI & MNO statement: no illegal access found at operators; data structure does not match internal DBs,ATSI / MNO,EV-04,High
-2022-09 (ongoing),Inter-agency finger-pointing; no written breach notification to data subjects recorded in paper,Multi-party,EV-03/04,Medium
+﻿Date,Documented Public Event,Reported Actor / Source,Evidence Ref,Analytical Confidence
+2017-10-31,Mandatory prepaid SIM customer registration policy takes effect (Permenkominfo 12/2016 jo. 14/2017 & 21/2017),Kemenkominfo,Ref [1],High
+2022-08 (claim),Uploader claims dataset was collected in August 2022,'Bjorka' account (unverified claim),EV-01,Low (unverified claim)
+2022-08-31,"Forum listing claims to offer 1,304,401,300 SIM registration rows (claimed 87 GB uncompressed / ~18 GB compressed) for US$50,000",'Bjorka' account,EV-01,High (post existence); Low (scale & attribution)
+2022-09-01,"Public sample file released (claimed 2M rows; media reports ~143.2 MB and ~1,597,830 independently counted rows)",'Bjorka' account (analyzed via secondary reports),EV-02,Medium-High (secondary OSINT)
+2022-09-01,Press Release No. 378: Kemenkominfo states it does not store SIM registration databases and notes format differences,Kemenkominfo,EV-03,High
+2022-09-02,"ATSI, MNOs, and Ditjen Dukcapil issue public statements noting no detected internal intrusion and differing internal schemas",ATSI / MNOs / Dukcapil,"EV-04, EV-05",High
+2022-09-05+,Inter-agency cybersecurity coordination; divergent public statements highlight need for unified crisis & audit governance,Kemenkominfo / BSSN / Polri / MNOs,EV-03..05,High
+2022-10-17,Enactment of Law No. 27/2022 on Personal Data Protection (UU PDP — non-retroactive retrospective benchmark),Government & DPR RI,UU 27/2022,High

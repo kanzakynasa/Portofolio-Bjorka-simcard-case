@@ -1,4 +1,4 @@
-﻿Asset ID,Asset,Classification,Owner (Presumed),Sensitive Data
-AST-01,National SIM Card Registration Aggregated Database,Confidential,Kominfo / MNO / aggregator (unconfirmed),"NIK, MSISDN, operator, registration date"
-AST-02,National Civil Registry Master Data (NIK),Confidential,Directorate General of Dukcapil,"NIK, civil registration data"
-AST-03,Mobile Operator Provisioning Log Repository,Restricted,MNOs,"MSISDN, activation logs"
+﻿Asset Category ID,Modeled Ecosystem Asset Category,Sensitivity Classification,Ecosystem Custodianship Context,Evaluated Data Attributes (Analytical Model Only)
+AST-01,SIM Registration Validation Exchange / Aggregation Layer (Hypothesized Category),Confidential,Multi-stakeholder / intermediary integration layer (exact breach source unestablished),"NIK, MSISDN, operator label, registration timestamp"
+AST-02,Civil Registry NIK Validation Reference Service,Confidential,Directorate General of Dukcapil (does not store MSISDN/operator per public statement),NIK-KK validation status response
+AST-03,Mobile Network Operator Subscriber Provisioning & Activation Logs,Restricted,Respective Mobile Network Operators (MNOs),"MSISDN, operator activation timestamp, validation reference"

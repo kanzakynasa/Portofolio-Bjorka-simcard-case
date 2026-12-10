@@ -1,6 +1,6 @@
-﻿Activity,Kominfo,Dukcapil,Operators (MNO),BSSN,Vendors / Partners
-Forensic investigation of breach point,C,C,R,A,R
-API gateway security & authentication,I,A,R,C,R
-Official public incident notification,A,C,R,C,I
-Cybercrime law enforcement,I,I,I,C (Polri: A),I
-SIM registration governance redesign,A,C,C,C,I
+﻿Proposed Governance Activity (Forward-Looking Model),Kemenkominfo / Komdigi,Ditjen Dukcapil,Operators (MNO),BSSN,Third-Party Vendors / Partners
+Coordinated technical forensic triage across integration points,C,C,R,A,R
+"API gateway authentication, rate-limiting & data minimization",I,A,R,C,R
+Unified public crisis communication & subject notification protocol,A,C,R,C,I
+Cybercrime investigation Support (Law Enforcement: Polri = A),I,I,I,C,I
+Feasibility & governance review of SIM registration architecture,A,C,C,C,I

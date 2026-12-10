@@ -1,2 +1,3 @@
-Frameworks: NIST SP 800-61 Rev. 2 (incident handling), ISO/IEC 27037:2012 (digital evidence), IRAC (legal analysis), ISO/IEC 27001:2022 Annex A (controls), NIST CSF 2.0.
-Workflow: Evidence intake & triage -> verification & inference discipline -> legal mapping -> control & risk assessment -> CAPA roadmap.
+Methodology: Secondary OSINT desk-review (Zero-PII) + normative legal analysis (IRAC) + retrospective GRC control & risk evaluation.
+Reference Frameworks: NIST SP 800-61 Rev. 2 (incident handling), ISO/IEC 27037:2012 (digital evidence inference boundaries), ISO/IEC 27001:2022 Annex A & NIST CSF 2.0 (retrospective potential control gaps).
+Workflow: Sanitized secondary source intake -> inference boundary & synthetic format-check demo -> temporal legal separation (in-force Aug 2022 law vs. retrospective/comparative benchmarks) -> potential control gap & conditional risk assessment -> feasibility-prioritized CAPA roadmap.

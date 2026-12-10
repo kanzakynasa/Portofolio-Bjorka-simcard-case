@@ -1,3 +1,3 @@
-**Definition of T0:** The timestamp when the Incident Commander confirms the incident and initiates the CAPA plan (not explicitly defined in the paper).
-In the context of the 2022 case, a reasonable T0 is September 1, 2022 (public sample release and initial official statements), though T0 should formally be set by the owning organization.
-`CAPA-01..04` originate directly from Table 5 of the paper; `CAPA-05..09` are derived proposals whose target timelines are recommendations rather than binding decisions.
+**Definition of T0:** The timestamp when an authorized Incident Commander formally confirms scope and initiates coordinated remediation.
+In a historical case-study exercise referencing September 2022, September 1, 2022 (release of the public sample and initial stakeholder inquiries) serves as an illustrative analytical `T0`, whereas operational `T0` must be set formally by the responsible organization.
+`CAPA-01..04` correspond to Table 5 of the revised paper; `CAPA-05..09` are supplementary risk-prioritized governance proposals. Biometric and SMS-channel measures are explicitly gated on proportionality, privacy protection, accessibility, and architectural feasibility evaluations.

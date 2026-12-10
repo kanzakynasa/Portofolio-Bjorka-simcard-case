@@ -1,12 +1,12 @@
-﻿Session,Topic,Relevance,Rationale
-P01,Cyber governance & regulatory architecture,Highly relevant,
-P02,E-commerce consumer contracts / dark patterns,Not relevant,Not a retail subscription terms dispute
-P03,IT forensic law & digital evidence standards,Highly relevant,
-P04,Cybercrime offenses under UU ITE,Highly relevant,
-P05,Intellectual property & software licensing,Not relevant,No copyright or open-source licensing dispute
-P06,IT contracts & vendor management,Highly relevant,Aggregators & third-party partners
-P07,Compliance audit & system security,Highly relevant,
-P08,(to be completed from syllabus),,
-P09-P10,Cybersecurity consulting lab & IRAC,Highly relevant,
-P11,Personal data protection regime,Highly relevant,
-P12,ISO/NIST cybersecurity standards,Highly relevant,
+﻿Session,Syllabus Topic,Case Relevance,Analytical Justification
+P01,Cyber governance & regulatory architecture,Highly relevant,Multi-stakeholder telecom and civil-registry governance boundaries
+P02,E-commerce consumer contracts / dark patterns,Not directly relevant,Case does not involve retail subscription dark patterns
+P03,IT forensic law & digital evidence standards,Highly relevant,ISO/IEC 27037 inference discipline and secondary OSINT limitations
+P04,Cybercrime offenses under UU ITE,Highly relevant,Normative evaluation of UU ITE Art. 30 jo. 46 and Art. 32 jo. 48
+P05,Intellectual property & software licensing,Not directly relevant,No software copyright or open-source licensing dispute
+P06,IT contracts & third-party/vendor management,Highly relevant,Data-sharing agreements (PKS) and intermediary/distribution partners
+P07,Security control evaluation & audit boundaries,Highly relevant,Distinguishing external OSINT potential control gaps from internal compliance audits
+P08,Midterm integrative evaluation (UTS),Contextually relevant,Integrative checkpoint bridging legal doctrine and technical risk analysis
+P09-P10,Cybersecurity consulting lab & IRAC methodology,Highly relevant,Structured IRAC legal reasoning and risk-prioritized GRC advisory
+P11,Personal data protection legal regimes,Highly relevant,"PP 71/2019, Permenkominfo 20/2016, retrospective UU PDP 27/2022, and EU GDPR comparison"
+P12,ISO/IEC 27001 & NIST CSF cybersecurity frameworks,Highly relevant,Retrospective mapping of ISO/IEC 27001:2022 Annex A and NIST CSF 2.0
