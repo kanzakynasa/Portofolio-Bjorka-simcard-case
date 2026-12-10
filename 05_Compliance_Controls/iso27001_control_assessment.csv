@@ -1,0 +1,5 @@
+﻿Kontrol (Annex A 2022),Nama,Temuan (desk review),Status,Bukti,Rekomendasi,ID CAPA
+A.8.24,Use of cryptography,NIK & MSISDN tersimpan/diekspor plaintext tanpa enkripsi (mis. AES-256),Non-Compliant Mayor,EV-02,Enkripsi at-rest & in-transit; manajemen kunci/HSM,CAPA-03
+A.8.11,Data masking,Tanpa dynamic data masking; 16 digit NIK terbuka utuh,Non-Compliant Mayor,EV-02,DDM/tokenisasi NIK pada antarmuka & laporan,CAPA-03
+A.8.16,Monitoring activities,Tidak ada deteksi anomali bulk query pada DB registrasi,Non-Compliant Kritis,EV-02 (inferensi),SIEM + UEBA + alert volume kueri,CAPA-05
+A.8.12,Data leakage prevention,Tidak ada DLP di egress; transmisi 87 GB tak terhenti,Non-Compliant Mayor,EV-01,"DLP egress, ambang volume, segmentasi",CAPA-06

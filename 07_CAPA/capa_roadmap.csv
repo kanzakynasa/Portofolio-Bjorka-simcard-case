@@ -1,0 +1,10 @@
+﻿ID,Tindakan,PIC,Prioritas,Target,Bukti Verifikasi,Risiko Terkait,Status
+CAPA-01,Rotasi kredensial & revokasi API token lama,SecOps MNO & Dukcapil,P1 Kritis,T+24 jam,Log pencabutan token; konfigurasi WAF API,RSK-01,Open
+CAPA-02,Forensic sample matching log SMS 4444,Tim Forensik BSSN & MNO,P1 Kritis,T+48 jam,Berita Acara Analisis Korelasi Hash,"RSK-01,04",Open
+CAPA-03,Dynamic data masking NIK + enkripsi data,DBA & Tim Pengembang,P2 Tinggi,T+14 hari,Hasil uji query penyamaran 16 digit NIK,RSK-01,Open
+CAPA-04,Biometrik wajah wajib untuk penggantian SIM,VP Layanan Pelanggan MNO,P2 Tinggi,T+30 hari,SOP gerai baru; log integrasi Dukcapil,RSK-02,Open
+CAPA-05,SIEM terpusat + log WORM 12 bulan (usulan),SecOps,P2 Tinggi,(tentukan),Konfigurasi & uji alert,RSK-03,Usulan
+CAPA-06,DLP egress (usulan),Network Security,P2 Tinggi,(tentukan),Aturan DLP & uji,RSK-01,Usulan
+CAPA-07,Moratorium & tinjau PKS pihak ketiga,Legal & Vendor Mgmt,P2 Tinggi,(tentukan),Daftar PKS tertinjau,RSK-04,Usulan
+CAPA-08,Inventaris aset & data flow registrasi SIM,GRC Office,P3 Sedang,(tentukan),Data flow diagram,RSK-01,Usulan
+CAPA-09,Pusat Tanggap Krisis Privasi & playbook notifikasi,Kominfo/BSSN/MNO,P3 Sedang,(tentukan),Playbook; kanal publik,RSK-04,Usulan

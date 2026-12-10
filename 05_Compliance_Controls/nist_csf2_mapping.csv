@@ -1,0 +1,7 @@
+﻿Fungsi CSF 2.0,Kategori,Temuan terkait,Tindakan,Risk/CAPA
+GOVERN (GV),GV.RR / GV.SC,Peran antar-lembaga tak jelas; manajemen pihak ketiga lemah,"RACI baku, PKS vendor ber-SLA keamanan",RSK-04 / CAPA-07
+IDENTIFY (ID),ID.AM / ID.RA,Aset agregasi tak teridentifikasi jelas,Inventaris aset & data flow,RSK-01 / CAPA-08
+PROTECT (PR),PR.DS / PR.AA,Plaintext; autentikasi API lemah,"Enkripsi, masking, mTLS, rate-limit","RSK-01 / CAPA-01,03"
+DETECT (DE),DE.CM / DE.AE,Tanpa deteksi bulk exfiltration,"SIEM, anomaly detection",RSK-03 / CAPA-05
+RESPOND (RS),RS.MA / RS.CO,Komunikasi publik saling bantah,Playbook komunikasi & notifikasi,"RSK-04 / CAPA-02,09"
+RECOVER (RC),RC.CO,Tidak ada kanal verifikasi korban,Pusat Tanggap Krisis Privasi,RSK-04 / CAPA-09
